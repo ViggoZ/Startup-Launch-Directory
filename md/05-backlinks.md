@@ -99,6 +99,7 @@
 |https://www.startupaitools.com/submit-ai-tools/              |                                                                                                                  |
 |https://peerlist.io/                                         |                                                                                                                  |
 |https://microlaunch.net/                                     |                                                                                                                  |
+|https://rankinpublic.xyz/                                     |Free startup & SaaS launch leaderboard (DR 55) with keyless Agent API (`POST /api/agent/submit`, `/llms.txt`) and free dofollow backlink via badge/social|
 |https://iui.su/                                              |                                                                                                                  |
 |                                                             |https://brandfetch.com/                                                                                           |
 |https://supertools.therundown.ai/submit                      |                                                                                                                  |
